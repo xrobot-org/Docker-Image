@@ -11,6 +11,7 @@ Docker image for XRobot build.
 - `esp32`: ESP-IDF based image for ESP32 builds
 - `ch32-riscv`: CH32 RISC-V image with the WCH `riscv32-wch-elf` toolchain
 - `hpm`: HPM image with the published Linux x64 mainline GNU `riscv32-unknown-elf` toolchain from `https://github.com/Jiu-xiao/hpm-linux-gcc-release/releases/tag/v0.1.0` and the HPM SDK `v1.13.0` (`HPM_SDK_BASE=/opt/hpm_sdk/v1.13.0`, `GNURISCV_TOOLCHAIN_PATH` points to the toolchain root)
+- `holychip`: Holychip HC32F401 build image with the GNU Arm `arm-none-eabi` toolchain and the Holychip `Peripherals_Lib` SDK `V1.0.13` (`HC32_SDK_BASE=/opt/holychip/Peripherals_Lib_V1.0.13/Libraries`)
 - `webots`: Webots and OpenCV based simulation image
 
 ## Publishing
